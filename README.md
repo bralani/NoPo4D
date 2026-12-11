@@ -157,14 +157,13 @@ torchrun \
 If you find this work useful, please cite:
 
 ```bibtex
-@misc{balice2026poseproblem4dfeedforward,
-      title={No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos},
-      author={Matteo Balice and Yanik Kunzi and Chenyangguang Zhang and Matteo Matteucci and Marc Pollefeys and Sungwhan Hong},
-      year={2026},
-      eprint={2605.22190},
-      archivePrefix={arXiv},
-      primaryClass={cs.CV},
-      url={https://arxiv.org/abs/2605.22190},
+@inproceedings{
+    balice2026no,
+    title={No Pose, No Problem in 4D: Feed-Forward Dynamic Gaussians from Unposed Multi-View Videos},
+    author={Matteo Balice and Yanik K{\"u}nzi and Chenyangguang Zhang and Matteo Matteucci and Marc Pollefeys and Sunghwan Hong},
+    booktitle={The Fortieth Annual Conference on Neural Information Processing Systems},
+    year={2026},
+    url={https://openreview.net/forum?id=2KlxKfG6ly}
 }
 ```
 
